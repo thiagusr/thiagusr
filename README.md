@@ -28,3 +28,13 @@
 - Técnico em Eletrônica · Escola Técnica Estadual Parobé
 - Pós-graduação em Vigilância em Saúde · Instituto Sírio-Libanês
 - Residência Tecnológica em TIC · Unisinos, financiada pelo MCTI
+
+### 💡 Comunicação
+
+<p align="left">
+  <a href="https://youtube.com/@siaportoalegre" target="_blank" rel="noopener noreferrer" title="Canal sobre os Sistema de Informações Ambulatoriais (SIA/SUS), onde apresento uma série de playlists sobre o tema">
+    <picture><img src="./assets/youtube.svg" height="48" alt="YouTube - Canal sobre os Sistema de Informações Ambulatoriais (SIA/SUS), onde apresento uma série de playlists sobre o tema" align="left" /></picture>
+  </a>
+  <a href="https://youtube.com/@siaportoalegre" target="_blank" rel="noopener noreferrer"><strong>Canal no YouTube</strong></a><br>
+  Canal sobre os <strong>Sistema de Informações Ambulatoriais (SIA/SUS)</strong>, onde apresento uma série de playlists sobre o tema.
+</p>
